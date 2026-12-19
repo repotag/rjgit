@@ -4,9 +4,14 @@ on: [push, pull_request]
 jobs:
   build:
     runs-on: ubuntu-latest
+    continue-on-error: ${{ endsWith(matrix.ruby, 'head') }}
     strategy:
       matrix:
-        ruby: [jruby-9.4.15.0, jruby-10.1.1.0, jruby-head]
+        ruby:
+          - jruby-9.4.15.0
+          - jruby-10.1.1.0
+          - jruby-head
+        fail_fast: false
     steps:
       - run: echo "The job was automatically triggered by a ${{ github.event_name }} event."
       - run: echo "This job is now running on a ${{ runner.os }} server hosted by GitHub!"
