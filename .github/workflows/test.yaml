@@ -6,8 +6,8 @@ jobs:
     runs-on: ubuntu-latest
     continue-on-error: ${{ endsWith(matrix.ruby, 'head') }}
     strategy:
-      fail_fast: false
       matrix:
+        fail-fast: false
         ruby:
           - jruby-9.4.15.0
           - jruby-10.1.1.0
