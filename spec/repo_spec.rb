@@ -21,7 +21,7 @@ describe LocalRefWriter do
   end
 
   it "inherits the write_info_refs method from its JGit superclass" do
-    expect(@writer.method(:write_info_refs).owner).to eql Java::OrgEclipseJgitLib::RefWriter
+    expect(@writer.method(:write_info_refs).owner).to eql Java::OrgEclipseJgitLib::PackedRefsWriter
   end
 
   it "throws a Java IOException when the destination file is not writable" do
