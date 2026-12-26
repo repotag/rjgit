@@ -7,6 +7,6 @@ gem 'coveralls', '~> 0.8.23', require: false
 
 group :test do
   gem 'rspec', '~> 3.13.2'
-  gem 'rspec-collection_matchers', '~> 1.1.2'
+  gem 'rspec-collection_matchers', '~> 1.2.1'
   gem 'simplecov'
 end
